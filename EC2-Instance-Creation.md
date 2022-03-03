@@ -98,7 +98,7 @@ Now Open Putty and add host name as public IPV4 address:
 
 Go to data add login user name and expand SSH:
 
-<img width="1440" alt="Screen Shot 2022-03-03 at 1 32 23 AM" src="https://user-images.githubusercontent.com/100692886/156537210-609284d8-89de-468e-9a9f-7a7ddfa7b482.png">
+<img width="1436" alt="Screen Shot 2022-03-03 at 1 32 23 AM" src="https://user-images.githubusercontent.com/100692886/156546149-188c12fa-70ea-414a-90b3-30a3f1ad608e.png">
 
 Now go to Auth and browse private key we downloaded earlier from putty:
 
