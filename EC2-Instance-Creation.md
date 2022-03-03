@@ -50,7 +50,8 @@ Download Public Key:
 
 Launch EC2 instance:
 
-<img width="1440" alt="Screen Shot 2022-03-03 at 1 05 12 AM" src="https://user-images.githubusercontent.com/100692886/156532348-02616080-4144-41e6-b7a7-bc93df4587e5.png">
+<img width="1423" alt="Screen Shot 2022-03-03 at 1 05 12 AM" src="https://user-images.githubusercontent.com/100692886/156544487-9dd61433-beb7-4eff-8d19-78c90c0caeae.png">
+
 
 View Launched Instance:
 
