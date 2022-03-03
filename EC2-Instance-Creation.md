@@ -28,7 +28,8 @@ Select Next Step:
 
 Select Next Step:
 
-<img width="1440" alt="Screen Shot 2022-03-03 at 12 56 17 AM" src="https://user-images.githubusercontent.com/100692886/156530883-99aaa3ef-1ef8-4647-850b-9732e21676aa.png">
+<img width="1434" alt="Screen Shot 2022-03-03 at 12 56 17 AM" src="https://user-images.githubusercontent.com/100692886/156543475-ff3beebf-aeb7-4956-9088-7493b728d2c3.png">
+
 
 Select Next Step:
 
