@@ -1,5 +1,9 @@
 Usage inside the Amazon AWS console: The below graphs show the CPU utilization of the EC2 instance, Disk Reads, Disk Read, Network packets etc.
 
+![1](https://user-images.githubusercontent.com/100692886/156549916-1f89ed61-58ad-47ce-abaa-de266f5a58ac.PNG)
+
+![2](https://user-images.githubusercontent.com/100692886/156549941-57cc4507-e5d3-4360-b45f-c2d11cc8392f.PNG)
+
 Discussing EC2 Versus Elastic BeanStalk
 
 AWS EC2:
