@@ -67,7 +67,8 @@ Now we need to generate private key by loading public key in Puttygen applicatio
 
 Download Private key in a ppk file by clicking on save private key button:
 
-<img width="1440" alt="Screen Shot 2022-03-03 at 1 15 03 AM" src="https://user-images.githubusercontent.com/100692886/156534003-edd78d53-9bc6-4a80-8a33-42fe75740dd9.png">
+<img width="1425" alt="Screen Shot 2022-03-03 at 1 15 03 AM" src="https://user-images.githubusercontent.com/100692886/156544983-44b69f4b-932e-46e7-b0e2-58c9d0741b92.png">
+
 
 Now go to Elastic IP section, click on allocate elastic IP address and click on allocate without changing any details:
 
