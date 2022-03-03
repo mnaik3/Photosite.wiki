@@ -3,7 +3,8 @@ https://youtu.be/aVERF7vZlq8
 
 Login to AWS login console:
 
-<img width="1414" alt="Screen Shot 2022-03-01 at 8 46 55 PM" src="https://user-images.githubusercontent.com/100692886/156296944-d1e9f2de-7cf7-4e6c-a061-5b4e5baa905b.png">
+<img width="1400" alt="Screen Shot 2022-03-01 at 8 46 55 PM" src="https://user-images.githubusercontent.com/100692886/156543932-12eaec17-5fdf-4258-8318-0089ab0fd135.png">
+
 
 Launching EC2 Instance:
 
