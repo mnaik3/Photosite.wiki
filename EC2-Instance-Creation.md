@@ -76,7 +76,8 @@ Now go to Elastic IP section, click on allocate elastic IP address and click on 
 
 Elastic IP allocated successfully:
 
-<img width="1429" alt="Screen Shot 2022-03-03 at 1 19 15 AM" src="https://user-images.githubusercontent.com/100692886/156534715-05121078-898f-4c4d-958d-7707c088b459.png">
+<img width="1429" alt="Screen Shot 2022-03-03 at 1 19 15 AM" src="https://user-images.githubusercontent.com/100692886/156545617-866d4ab6-1b3a-4e9b-a504-80ec4c111d4c.png">
+
 
 Associate IP address by clicking on associate Elastic IP Address:
 
@@ -88,7 +89,8 @@ Add running Instance and click associate:
 
 IP associated successfully:
 
-<img width="1440" alt="Screen Shot 2022-03-03 at 1 27 57 AM" src="https://user-images.githubusercontent.com/100692886/156536335-4c1f526c-f6fc-4918-97b7-cf51bba59582.png">
+<img width="1437" alt="Screen Shot 2022-03-03 at 1 27 57 AM" src="https://user-images.githubusercontent.com/100692886/156545829-3e1de3b4-598c-4317-b08e-819147b096a2.png">
+
 
 Now Open Putty and add host name as public IPV4 address:
 
