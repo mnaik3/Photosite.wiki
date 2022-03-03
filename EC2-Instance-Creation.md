@@ -106,7 +106,7 @@ Now go to Auth and browse private key we downloaded earlier from putty:
 
 Connected to Putty Server successfully:
 
-<img width="1440" alt="Screen Shot 2022-03-03 at 1 38 23 AM" src="https://user-images.githubusercontent.com/100692886/156538936-9ae0ba1a-e2a1-499c-ba66-d24faafb3eb0.png">
+<img width="1429" alt="Screen Shot 2022-03-03 at 1 38 23 AM" src="https://user-images.githubusercontent.com/100692886/156546649-ee6e94b5-d693-42d2-a032-a73d76ba1707.png">
 
 
 Run Below commands one by one on Putty command prompt:
