@@ -64,5 +64,29 @@ On bucket policy screen go to policy generator:
 
 <img width="1439" alt="Screen Shot 2022-03-05 at 2 33 04 PM" src="https://user-images.githubusercontent.com/100692886/156901950-d359dc35-918b-47fb-aee1-6603d356330a.png">
 
+Select Type of policy and principal as below:
+
+<img width="1435" alt="Screen Shot 2022-03-05 at 4 55 56 PM" src="https://user-images.githubusercontent.com/100692886/156904737-fdede37c-4789-4566-8a98-237555b44021.png">
+
+Select Getobject, Putobject in actions tab, Copy ARN from Policy screen paste it to ARN field and add /* to the end of the ARN pasted and finally click on Add statement:
+
+<img width="1432" alt="Screen Shot 2022-03-05 at 4 58 55 PM" src="https://user-images.githubusercontent.com/100692886/156904837-355a9193-8c42-47e5-83ad-471c12861023.png">
+
+Click on generate policy:
+
+<img width="1435" alt="Screen Shot 2022-03-05 at 5 05 01 PM" src="https://user-images.githubusercontent.com/100692886/156904859-b4c103b0-9936-4dbe-9d77-598732df90bc.png">
+
+Now Copy the policy generated:
+
+<img width="1434" alt="Screen Shot 2022-03-05 at 5 06 33 PM" src="https://user-images.githubusercontent.com/100692886/156904905-086f7244-c874-4125-a7be-190110c262fd.png">
+
+Paste this policy on main console policy field as below and save changes:
+
+<img width="1432" alt="Screen Shot 2022-03-05 at 5 09 10 PM" src="https://user-images.githubusercontent.com/100692886/156904940-f5b218c6-0f4c-4503-9f4a-a0b8b7b13799.png">
+
+Policy is saved successfully:
+
+<img width="1430" alt="Screen Shot 2022-03-05 at 5 10 37 PM" src="https://user-images.githubusercontent.com/100692886/156904967-a2b74535-1c01-469f-9370-8f8ca6bfa100.png">
+
 
 
