@@ -16,6 +16,8 @@ localhost:3000/user/index - This page displays all the users
 localhost:3000/photo/id - This page navigates and displays the photos of the selected user and along with the comments
 The below link is displaying the screenshots of the output of the application https://github.com/Jahnavi-KS/PhotoSite/wiki/Ruby-on-Rails-application
 
+AWS EC2 launched link (Currently Running Instance): http://54.175.80.69:3000/user/index
+
 The YouTube URL for creating application in rubymine is: https://youtu.be/hE9olc9c9Ko
 
 The YouTube URL for running application in docker is: https://youtu.be/OuawMrBZ6A0
