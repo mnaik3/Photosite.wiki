@@ -14,7 +14,7 @@ Following URLs are created:
 
 localhost:3000/user/index - This page displays all the users
 localhost:3000/photo/id - This page navigates and displays the photos of the selected user and along with the comments
-The below link is displaying the screenshots of the output of the application https://github.com/Jahnavi-KS/PhotoSite/wiki/Ruby-on-Rails-application
+The below link is displaying the screenshots of the output of the application https://github.com/mnaik3/Photosite/wiki/Ruby-on-Rails-application
 
 AWS EC2 launched link (Currently Running Instance): http://54.175.80.69:3000/user/index
 
